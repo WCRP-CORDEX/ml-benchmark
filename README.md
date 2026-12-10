@@ -2,9 +2,31 @@
 
 <!-- --8<-- [start:home1] -->
 
-CORDEX ML-Bench is a benchmark designed to evaluate the performance of machine learning–based climate downscaling models across different regions covering both the standard (perfect prognosis Empirical-Statistical Downscaling, ESD) and emulation climate downscaling approaches. It defines standardized training and test experiments assessing various downscaling challenges along with the corresponding datasets from Regional Climate Models (RCMs) driven by different Global Climate Models (GCMs). 
+CORDEX ML-Bench is the first benchmark developed under the [CORDEX](***) initiative to evaluate machine learning models for regional climate downscaling across multiple regions. It provides standardized training and testing protocols for two classes of methods: observation-based downscaling and regional climate model (RCM) emulation. The benchmark datasets include RCM simulations driven by different global climate models (GCMs). 
 
-This repository contains all the materials, instructions, and datasets required to run the different experiments, as well as notebooks illustrating the process. It also includes instructions for registering, evaluating and submitting contributions to participate in the online benchmarking, with results publicly reported on this page.
+More than 40 methods were submitted during the initial blind phase. The experimental design and first results are described in [Rampal et al. (2027)](https://arxiv.org/abs/2606.29172)). The benchmark remains open to new submissions, and all methods are evaluated using the same protocol. The submission dates distinguish methods evaluated during the blind phase (submitted before July 2026) from later contributions, for which the test data were publicly available. 
+
+The latest benchmark results are available through the two links below, which list the submitted models and show how they perform across experiments.
+
+- The table of [contributing models](https://WCRP-CORDEX.github.io/ml-benchmark/results/models) lists the submitted methods and provides links to publications and code repositories where available.
+- The [scoreboards](https://WCRP-CORDEX.github.io/ml-benchmark/results/scoreboard/) reports and compares model performance across experiments, including a ranking of best performing methods.
+
+## Contributing to the Benchmark
+
+<!-- --8<-- [start:contributing] -->
+
+For later submissions, contributors are expected to follow the prescribed training and testing protocol and keep the test data separate from model development, tuning and selection.
+
+Benchmarking allows users to compare the performance of their own models against well-established reference approaches. Contributing to the online benchmarking requires model registration and uploading the evaluation results for the different experiments. The following pages guide you through the whole process, from fetching the benchmark dataset to submitting your evaluation results:
+
+* [Dataset overview](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/data/) introduces the dataset: the three domains, the variables used as predictors or predictands, and the file structure.
+* [Train your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/training/) gives you a possible training workflow.
+* [Submit your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/submission/) explains how your model output must be organized and how to register your model via [GitHub Issues](https://github.com/WCRP-CORDEX/ml-benchmark/issues/new?template=ml_benchmark_submission.yaml).
+* [Evaluate your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/evaluation/) teaches how to run the `evaluate` tool within this repository to produce the necessary benchmark metrics.
+
+<!-- --8<-- [end:contributing] -->
+
+
 
 **Development Status Notice**  
 *This repository is currently under active development. As a result, the structure, documentation, datasets and experimental protocols may change in the near future. Users should be aware that updates may require adjustments to existing workflows. We recommend regularly checking for updates.*
@@ -96,31 +118,7 @@ zipfile
 
 <!-- --8<-- [end:intro] -->
 
-## Contributing to the Benchmark
 
-<!-- --8<-- [start:contributing] -->
-
-Benchmarking allows users to compare the performance of their own models against well-established reference approaches. Contributing to the online benchmarking requires model registration and uploading the evaluation results for the different experiments. The following pages guide you through the whole process, from fetching the benchmark dataset to submitting your evaluation results:
-
-* [Dataset overview](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/data/) introduces the dataset: the three domains, the variables used as predictors or predictands, and the file structure.
-* [Train your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/training/) gives you a possible training workflow.
-* [Submit your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/submission/) explains how your model output must be organized and how to register your model via [GitHub Issues](https://github.com/WCRP-CORDEX/ml-benchmark/issues/new?template=ml_benchmark_submission.yaml).
-* [Evaluate your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/evaluation/) teaches how to run the `evaluate` tool within this repository to produce the necessary benchmark metrics.
-
-<!-- --8<-- [end:contributing] -->
-
-## Results
-
-<!-- --8<-- [start:results] -->
-
-The models currently included in the benchmark and their performance can be explored in the following pages:
-
-- [Contributing models](https://WCRP-CORDEX.github.io/ml-benchmark/results/models/) lists the models and provides, when available, links to their respective reference and implementation repositories.
-- The [Scoreboards](https://WCRP-CORDEX.github.io/ml-benchmark/results/scoreboard/) section compares model performances, with a specific page for each training experiment.
-
-<!-- --8<-- [end:results] -->
-
-<!-- --8<-- [start:home2] -->
 
 ## Citation
 
