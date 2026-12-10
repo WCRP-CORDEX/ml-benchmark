@@ -11,7 +11,7 @@ The latest benchmark results are available through the two links below, which li
 
 ## Overview of the Benchmark: Datasets and Experiments
 
-The benchmark covers three geographic regions: New Zealand (NZ), Europe (ALPS) and South Africa (SA) with ~10km target resolution. Training and test datasets (NetCDF files, approximately 5 GB per domain) are provided for each region, including common large-scale predictors ($Z$, $U$, $V$, $T$, $Q$ at 850, 700, 500, and 300 $hPa$, at a resolution of 200km), as well as model orography, and predictands (daily maximum temperature and total precipitation). More information in the [dataset page](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/data/).
+The benchmark covers three geographic regions: New Zealand (NZ), Europe (ALPS) and South Africa (SA) with ~10km target resolution. Training and test datasets (NetCDF files, approximately 5 GB per domain) are provided for each region, including common large-scale predictors ($Z$, $U$, $V$, $T$, $Q$ at 850, 700, 500, and 300 $hPa$, at a resolution of 200km), as well as model orography, and predictands (daily maximum temperature and total precipitation). More information in the [dataset page](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/data).
 
 <div align="center">
 <img src="images/CORDEX_ML-bench_domains.png" alt="CORDEX ML-Bench domains" width="500"/>
@@ -19,39 +19,7 @@ The benchmark covers three geographic regions: New Zealand (NZ), Europe (ALPS) a
 
 The benchmark covers two experiments with different tests focusing on the standard observation-based empirical-statistical downscaling (ESD) and RCM downscaling emulation approaches. For each region, data is provided from a single RCM driven by two different GCMs, one used both for training and testing (denoted below as `same GCM`) and the other only used to test transferability (denoted as `different GCM`).
 
-For both experiments, training is based on perfect (upscaled) predictors from the RCM while test experiments explore both perfect and imperfect (from the driving GCM) predictors. Predictands (target for training) correspond to the RCM daily, high-resolution 10 km maximum temperature and total precipitation output.
-
-### ESD Pseudo-Reality
-
-A 20-year (1961–1980) training period in present climate conditions, designed to mimic the standard statistical climate downscaling approach and test extrapolation capabilities of the methods.
-
-| Test   | Test Period | Predictor type | Eval |
-|----------------|---------------|----------------|------|
-| Test 1 : Perfect Cross-Validation | Historical<br>(1981–2000) | Perfect (from RCM),<br>same GCM | Error, Clim |
-| Test 2: Imperfect Cross-Validation | Historical<br>(1981–2000) | Imperfect (from GCM),<br>same GCM | Error, Clim |
-| Test 3: Perfect Extrapolation | 2041–2060<br>2080–2099 | Perfect (from RCM),<br>same GCM | Change signal for mid/final term |
-| Test 4: Imperfect Extrapolation | 2041–2060<br>2080–2099 | Imperfect (from GCM),<br>same GCM | Change signal for mid/final term |
-| Test 5: Perfect Extrapolation<br>(GCM Transferability) | 2041–2060<br>2080–2099 | Perfect (from RCM),<br>different GCM | Change signal for mid/final term |
-
-
-### Emulator Hist+Future
-
-A 40-year (1961–1980 + 2080–2099) training period combining present and future climates, focused on testing interpolation and transferability of emulators.
-
-| Test   | Test Period | Predictor type | Eval |
-|----------------|---------------|----------------|------|
-| Test 1: Perfect Cross-Validation | Historical<br>(1981–2000) | Perfect (from RCM),<br>same GCM | Error, Clim |
-| Test 2: Imperfect Cross-Validation | Historical<br>(1981–2000) | Imperfect (from GCM),<br>same GCM | Error, Clim |
-| Test 3: Perfect Interpolation  | 2041–2060  | Perfect (from RCM),<br>same GCM | Change signal |
-| Test 4: Imperfect Interpolation | 2041–2060  | Imperfect (from GCM),<br>same GCM | Change signal |
-| Test 5: Perfect Interpolation<br>(GCM Transferability) | 2041–2060  | Perfect (from RCM),<br>different GCM | Change signal |
-| Test 6: Imperfect Interpolation<br>(GCM Transferability) | 2041–2060  | Imperfect (from GCM),<br>different GCM | Change signal |
-
-## Model Training and Evaluation
-
-For each experiment, models must be trained for the two required target variables (maximum temperature and precipitation), jointly (multivariate) or individually. If possible, please train the models both with and without model orography as a covariate (this will correspond to two separate submissions; for more details, see [Submit your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/submission/)). This will allow us to assess the importance of including such covariates in the models. Some examples of model training can be found in [Train your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/training/).
-
-To evaluate models, we use the [ml-evaluation](https://github.com/c3s-cordex-ml/ml-evaluation) library , which includes a comprehensive set of evaluation diagnostics for assessing ML-based downscaling methods. `ml-evaluation` incorporates a specific `benchmark` track that computes the six diagnostic metrics that are used for benchmarking. Guidelines for evaluating your model are in [Evaluate your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/evaluation/).
+For both experiments, training is based on perfect (upscaled) predictors from the RCM while test experiments explore both perfect and imperfect (from the driving GCM) predictors. Predictands (target for training) correspond to the RCM daily, high-resolution 10 km maximum temperature and total precipitation output. More information in the [training page](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/training).
 
 ## Contributing to the Benchmark
 
