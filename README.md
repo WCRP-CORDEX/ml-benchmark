@@ -1,5 +1,7 @@
 # CORDEX ML-Bench: A benchmark for Machine Learning-Based Regional Climate Downscaling
 
+<!-- --8<-- [start:home1] -->
+
 CORDEX ML-Bench is the first benchmark developed under the [CORDEX](https://cordex.org) initiative to evaluate machine learning models for regional climate downscaling across multiple regions. It provides standardized training and testing protocols for two classes of methods: observation-based downscaling and regional climate model (RCM) emulation. The benchmark datasets include RCM simulations driven by different global climate models (GCMs). 
 
 More than 40 methods were submitted during the initial blind phase. The experimental design and first results are described in [Rampal et al. (2027)](https://arxiv.org/abs/2606.29172)). The benchmark remains open to new submissions, and all methods are evaluated using the same protocol. The submission dates distinguish methods evaluated during the blind phase (submitted before July 2026) from later contributions, for which the test data were publicly available. 
@@ -8,6 +10,10 @@ The latest benchmark results are available through the two links below, which li
 
 - The table of [contributing models](https://WCRP-CORDEX.github.io/ml-benchmark/results/models) lists the submitted methods and provides links to publications and code repositories where available.
 - The [scoreboards](https://WCRP-CORDEX.github.io/ml-benchmark/results/scoreboard/) reports and compares model performance across experiments, including a ranking of best performing methods.
+
+<!-- --8<-- [end:home1] -->
+
+<!-- --8<-- [start:intro1] -->
 
 ## Overview of the Benchmark: Datasets and Experiments
 
@@ -21,6 +27,10 @@ The benchmark covers two experiments with different tests focusing on the standa
 
 For both experiments, training is based on perfect (upscaled) predictors from the RCM while test experiments explore both perfect and imperfect (from the driving GCM) predictors. Predictands (target for training) correspond to the RCM daily, high-resolution 10 km maximum temperature and total precipitation output. More information in the [training page](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/training).
 
+<!-- --8<-- [end:intro1] -->
+
+<!-- --8<-- [start:contributing] -->
+
 ## Contributing to the Benchmark
 
 Contributors are expected to follow the prescribed training and testing protocol and keep the test data separate from model development, tuning and selection and require model registration and uploading the evaluation results for the different experiments. The following pages guide you through the different steps of the process:
@@ -29,6 +39,10 @@ Contributors are expected to follow the prescribed training and testing protocol
 * [Train your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/training/) gives you a possible training workflow.
 * [Submit your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/submission/) explains how your model output must be organized and how to register your model via [GitHub Issues](https://github.com/WCRP-CORDEX/ml-benchmark/issues/new?template=ml_benchmark_submission.yaml).
 * [Evaluate your model](https://WCRP-CORDEX.github.io/ml-benchmark/contributing/evaluation/) teaches how to run the `evaluate` tool within this repository to produce the necessary benchmark metrics.
+
+<!-- --8<-- [end:contributing] -->
+
+<!-- --8<-- [start:intro2] -->
 
 ## Requirements
 
@@ -64,9 +78,11 @@ torch
 xarray
 zipfile
 ```
+<!-- --8<-- [end:intro2] -->
+
+<!-- --8<-- [start:home2] -->
 
 ## Citation
-
 
 > Rampal, N., González-Abad, J., Addison, H., Baño-Medina, J., Bettolli, M. L., Blasone, V., Booth, B., Coppola, E., Di Gioia, S., Oldham-Dorrington, J., Doury, A., Engelbrecht, F., Fuentes-Franco, R., Gibson, P. B., Glawion, L., Hardy, C., Ivanov, M., Lee, H. K., Legasa, M. N., Olmo, M., Orr, A., Polz, J., Rogers, M. S. J., Schillinger, M., Sharma, S., Soares, P. M. M., Sobolowski, S., Steinkopf, J., Tang, W., Tian, J.-B., Tomé, R., Wang, K.-C., Wang, Y.-C., Watson, P. A. G., Wetherell, T., Widmann, M., & Gutiérrez, J. M. (2026). *CORDEX-ML-Bench: A Benchmark for Data-Driven Regional Climate Downscaling — Experiment Design and Overview*. [arXiv:2606.29172](https://arxiv.org/abs/2606.29172). 
 
