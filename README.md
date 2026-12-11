@@ -4,7 +4,7 @@
 
 CORDEX ML-Bench is the first benchmark developed under the [CORDEX](https://cordex.org) initiative to evaluate machine learning models for regional climate downscaling across multiple regions. It provides standardized training and testing protocols for two classes of methods: observation-based downscaling and regional climate model (RCM) emulation. The benchmark datasets include RCM simulations driven by different global climate models (GCMs). 
 
-More than 40 methods were submitted during the initial blind phase. The experimental design and first results are described in [Rampal et al. (2027)](https://arxiv.org/abs/2606.29172)). The benchmark remains open to new submissions, and all methods are evaluated using the same protocol. The submission dates distinguish methods evaluated during the blind phase (submitted before July 2026) from later contributions, for which the test data were publicly available. 
+More than 40 methods were submitted during the initial blind phase. The experimental design and first results are described in [Rampal et al. (2027)](https://arxiv.org/abs/2606.29172)). The benchmark remains open to new submissions, and all methods are evaluated using the same protocol. The submission dates distinguish methods evaluated during the blind phase (submitted before April 2026) from later contributions, for which the test data were publicly available. 
 
 The latest benchmark results are available through the two links below, which list the submitted models and show how they perform across experiments.
 
