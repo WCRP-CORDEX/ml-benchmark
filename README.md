@@ -46,7 +46,7 @@ Contributors are expected to follow the prescribed training and testing protocol
 
 ## Requirements
 
-The scripts in this repository, including the evaluation with [`ml-evaluation`](https://github.com/c3s-cordex-ml/ml-evaluation), run in a Python environment that can be created in two ways.
+The scripts in this repository run in a Python environment that can be created in two ways.
 
 **Option 1: Pixi.** [Pixi](https://pixi.sh) creates the environment inside the repository (in `.pixi/`) from `pixi.toml`, with the exact versions pinned in `pixi.lock`. Install Pixi once (on Windows, see the [installation guide](https://pixi.sh/latest/installation/)), then create the environment from the root of the repository:
 
