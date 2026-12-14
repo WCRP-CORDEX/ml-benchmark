@@ -1,0 +1,129 @@
+{
+  "model": "ViT-IFCAv1",
+  "train_experiment": "ESD_pseudo_reality",
+  "test_experiment": "Perfect_extrapolation",
+  "ensemble": {
+    "n_members": 10,
+    "members": [
+      0,
+      3,
+      5,
+      6,
+      7
+    ]
+  },
+  "variables": {
+    "tasmax": {
+      "bias_annstd": {
+        "aggregation": "mean",
+        "aggregate": 0.28920861581961316,
+        "domains": {
+          "ALPS": 0.14459513127803802,
+          "NZ": 0.27544325590133667,
+          "SA": 0.4475874602794647
+        }
+      },
+      "bias_max1day": {
+        "aggregation": "mean",
+        "aggregate": 1.5996773640314739,
+        "domains": {
+          "ALPS": 1.0673633813858032,
+          "NZ": 1.1441068649291992,
+          "SA": 2.587561845779419
+        }
+      },
+      "bias_mean": {
+        "aggregation": "mean",
+        "aggregate": 0.5260193347930908,
+        "domains": {
+          "ALPS": 0.3250666856765747,
+          "NZ": 0.5691312551498413,
+          "SA": 0.6838600635528564
+        }
+      },
+      "pss": {
+        "aggregation": "mean",
+        "aggregate": 0.9561063917967524,
+        "domains": {
+          "ALPS": 0.9545983761579251,
+          "NZ": 0.9406263897906861,
+          "SA": 0.9730944094416458
+        }
+      },
+      "ralsd": {
+        "aggregation": "mean",
+        "aggregate": 6.616824792419457,
+        "domains": {
+          "ALPS": 0.6021337718542817,
+          "NZ": 18.045455548830883,
+          "SA": 1.2028850565732094
+        }
+      },
+      "rmse": {
+        "aggregation": "mean",
+        "aggregate": 2.0138203303019204,
+        "domains": {
+          "ALPS": 1.6101105213165283,
+          "NZ": 1.4101440906524658,
+          "SA": 3.0212063789367676
+        }
+      }
+    },
+    "pr": {
+      "bias_max1day": {
+        "aggregation": "mean",
+        "aggregate": 22.106882159064572,
+        "domains": {
+          "ALPS": 11.038411372259647,
+          "NZ": 17.386074979201645,
+          "SA": 37.89616012573242
+        }
+      },
+      "bias_mean": {
+        "aggregation": "mean",
+        "aggregate": 0.4115306524929092,
+        "domains": {
+          "ALPS": 0.2248237430690423,
+          "NZ": 0.3665809299400809,
+          "SA": 0.6431872844696045
+        }
+      },
+      "bias_sdii": {
+        "aggregation": "mean",
+        "aggregate": 1.2998784874785487,
+        "domains": {
+          "ALPS": 1.2276775476572803,
+          "NZ": 1.0913075851885221,
+          "SA": 1.5806503295898438
+        }
+      },
+      "lhd": {
+        "aggregation": "mean",
+        "aggregate": 6.97487439238223,
+        "domains": {
+          "ALPS": 7.26912233998158,
+          "NZ": 5.616170087969758,
+          "SA": 8.03933074919535
+        }
+      },
+      "ralsd": {
+        "aggregation": "mean",
+        "aggregate": 11.167754194106811,
+        "domains": {
+          "ALPS": 4.155839210378684,
+          "NZ": 23.297592049697997,
+          "SA": 6.049831322243754
+        }
+      },
+      "rmse": {
+        "aggregation": "mean",
+        "aggregate": 7.691619475818648,
+        "domains": {
+          "ALPS": 4.783058736330538,
+          "NZ": 7.479142334863198,
+          "SA": 10.812657356262207
+        }
+      }
+    }
+  }
+}
