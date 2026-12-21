@@ -457,32 +457,30 @@ to reset the original sorting.
       <td align="right" data-values="0.11621231337388356;0.18224002172549567">0.12 / 0.18</td>
     </tr>
     <tr class="model-type--generative">
-      <td>ViT-IFCAv1<sup>†</sup></td>
+      <td>ViT-IFCAv1</td>
       <td data-sort="1" title="Generative"><span class="model-type">Gen.</span></td>
       <td align="center" data-sort="20260330" title="2026-03-30">Mar '26</td>
-      <td align="right" data-values="1.193151980638504;2.2156752347946167">1.19 / 2.22</td>
-      <td align="right" data-values="0.13132928684353828;0.6264956593513489">0.13 / 0.63</td>
-      <td align="right" data-values="0.49542179703712463;1.865834355354309">0.50 / 1.87</td>
-      <td align="right" data-values="8.255840372791923;9.624170302702046">8.26 / 9.62</td>
-      <td align="right" data-values="0.9880073559870683;0.956860399616166">0.99 / 0.96</td>
-      <td align="right" data-values="0.13299276307225227;0.3615153580904007">0.13 / 0.36</td>
+      <td align="right" data-values="1.247183581193288;2.0138203303019204">1.25 / 2.01</td>
+      <td align="right" data-values="0.1325424537062645;0.5260193347930908">0.13 / 0.53</td>
+      <td align="right" data-values="0.47371604045232135;1.5996773640314739">0.47 / 1.60</td>
+      <td align="right" data-values="5.782038115160837;6.616824792419457">5.78 / 6.62</td>
+      <td align="right" data-values="0.9865174789280567;0.9561063917967524">0.99 / 0.96</td>
+      <td align="right" data-values="0.1245295653740565;0.28920861581961316">0.12 / 0.29</td>
     </tr>
     <tr class="model-type--generative">
-      <td><i>ViT-IFCAv1-orog</i><sup>†</sup></td>
+      <td><i>ViT-IFCAv1-orog</i></td>
       <td data-sort="1" title="Generative"><span class="model-type">Gen.</span></td>
       <td align="center" data-sort="20260330" title="2026-03-30">Mar '26</td>
-      <td align="right" data-values="1.1985622942447662;2.195891499519348">1.20 / 2.20</td>
-      <td align="right" data-values="0.1462049037218094;0.7557480335235596">0.15 / 0.76</td>
-      <td align="right" data-values="0.5078857839107513;1.8768720030784607">0.51 / 1.88</td>
-      <td align="right" data-values="8.402392237014078;10.076420022551012">8.40 / 10.08</td>
-      <td align="right" data-values="0.9865535822550361;0.9533928479536787">0.99 / 0.95</td>
-      <td align="right" data-values="0.12934822961688042;0.4491726905107498">0.13 / 0.45</td>
+      <td align="right" data-values="1.2633127570152283;2.008428931236267">1.26 / 2.01</td>
+      <td align="right" data-values="0.17088021834691366;0.5643682777881622">0.17 / 0.56</td>
+      <td align="right" data-values="0.5645594000816345;1.5562446316083272">0.56 / 1.56</td>
+      <td align="right" data-values="5.822746718038947;6.871605472443778">5.82 / 6.87</td>
+      <td align="right" data-values="0.9844769610393129;0.9569944388665791">0.98 / 0.96</td>
+      <td align="right" data-values="0.12110276023546855;0.3455214450756709">0.12 / 0.35</td>
     </tr>
   </tbody>
 </table>
 </div>
-
-† Aggregated over a subset of domains only (ViT-IFCAv1, Perfect cross-validation: SA, NZ; ViT-IFCAv1, Perfect extrapolation: SA, NZ; ViT-IFCAv1-orog, Perfect cross-validation: SA, NZ; ViT-IFCAv1-orog, Perfect extrapolation: SA, NZ).
 
 ### Total precipitation
 
@@ -902,32 +900,30 @@ to reset the original sorting.
       <td align="right" data-values="2.0170360036895527;3.6130705461299932">2.02 / 3.61</td>
     </tr>
     <tr class="model-type--generative">
-      <td>ViT-IFCAv1<sup>†</sup></td>
+      <td>ViT-IFCAv1</td>
       <td data-sort="1" title="Generative"><span class="model-type">Gen.</span></td>
       <td align="center" data-sort="20260330" title="2026-03-30">Mar '26</td>
-      <td align="right" data-values="7.620563526952077;9.145899845562703">7.62 / 9.15</td>
-      <td align="right" data-values="0.30506433320191656;0.5048841072048427">0.31 / 0.50</td>
-      <td align="right" data-values="1.124939067234453;1.335978957389183">1.12 / 1.34</td>
-      <td align="right" data-values="14.524510662659768;27.641117552467033">14.52 / 27.64</td>
-      <td align="right" data-values="18.413304142323074;14.673711685970876">18.41 / 14.67</td>
-      <td align="right" data-values="3.759017014954904;6.827750418582554">3.76 / 6.83</td>
+      <td align="right" data-values="6.518767519367928;7.691619475818648">6.52 / 7.69</td>
+      <td align="right" data-values="0.2651318683395938;0.4115306524929092">0.27 / 0.41</td>
+      <td align="right" data-values="1.1516485536524403;1.2998784874785487">1.15 / 1.30</td>
+      <td align="right" data-values="12.25903836891497;22.106882159064572">12.26 / 22.11</td>
+      <td align="right" data-values="13.641331794852361;11.167754194106811">13.64 / 11.17</td>
+      <td align="right" data-values="4.255367079214316;6.97487439238223">4.26 / 6.97</td>
     </tr>
     <tr class="model-type--generative">
-      <td><i>ViT-IFCAv1-orog</i><sup>†</sup></td>
+      <td><i>ViT-IFCAv1-orog</i></td>
       <td data-sort="1" title="Generative"><span class="model-type">Gen.</span></td>
       <td align="center" data-sort="20260330" title="2026-03-30">Mar '26</td>
-      <td align="right" data-values="7.689975545531485;9.244175219408351">7.69 / 9.24</td>
-      <td align="right" data-values="0.26444552554561296;0.5287841205588063">0.26 / 0.53</td>
-      <td align="right" data-values="1.0045467291848522;1.5384771269596818">1.00 / 1.54</td>
-      <td align="right" data-values="17.31449042004393;32.283042997687886">17.31 / 32.28</td>
-      <td align="right" data-values="22.149979364127187;17.73743242753334">22.15 / 17.74</td>
-      <td align="right" data-values="2.9264258061252155;6.06052394962877">2.93 / 6.06</td>
+      <td align="right" data-values="6.543765861007013;7.733664122481664">6.54 / 7.73</td>
+      <td align="right" data-values="0.24881688706593552;0.4321128940217869">0.25 / 0.43</td>
+      <td align="right" data-values="1.0468511069162914;1.4084983913105382">1.05 / 1.41</td>
+      <td align="right" data-values="13.795460764796132;24.705204981959483">13.80 / 24.71</td>
+      <td align="right" data-values="16.576825219488608;13.715546998314302">16.58 / 13.72</td>
+      <td align="right" data-values="3.5826578287033968;6.258567354825872">3.58 / 6.26</td>
     </tr>
   </tbody>
 </table>
 </div>
-
-† Aggregated over a subset of domains only (ViT-IFCAv1, Perfect cross-validation: SA, NZ; ViT-IFCAv1, Perfect extrapolation: SA, NZ; ViT-IFCAv1-orog, Perfect cross-validation: SA, NZ; ViT-IFCAv1-orog, Perfect extrapolation: SA, NZ).
 
 <!-- SCOREBOARD:END -->
 
